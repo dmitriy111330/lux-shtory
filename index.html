@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Салон штор «ЛюксШторы»</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">ЛюксШторы</a>
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <button class="cta" id="callBtn">Заказать замер</button>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div>
+          <h1>Шторы, которые преображают дом</h1>
+          <p>Индивидуальный пошив, материалы премиум-класса, замер и монтаж по городу.</p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn">Посмотреть каталог</a>
+            <a href="#contact" class="btn ghost">Связаться</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161e64a2b?auto=format&fit=crop&w=800&q=60" alt="Шторы в интерьере">
+        </div>
+      </div>
+    </section>
+    <section id="catalog" class="section">
+      <div class="container">
+        <h2>Каталог популярных моделей</h2>
+        <p class="subtitle">Выберите стиль и материал — мы поможем с замером и установкой.</p>
+        <div class="grid products">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1560184897-6b8e5b0e6b4d?auto=format&fit=crop&w=800&q=60" alt="Римская штора">
+            <div class="card-body">
+              <h3>Римская штора «Классика»</h3>
+              <p class="price">от 5 500 ₽</p>
+              <p class="desc">Плотный хлопок, лёгкая формовка, идеально для спальни и гостиной.</p>
+              <div class="card-actions">
+                <button class="btn small" data-product="Римская штора «Классика»">Заказать</button>
+                <button class="btn small ghost" data-open-gallery="true">Посмотреть</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1600585153834-4c5f1f8b38c9?auto=format&fit=crop&w=800&q=60" alt="Рулонная штора">
+            <div class="card-body">
+              <h3>Рулонная штора «Мини»</h3>
+              <p class="price">от 4 200 ₽</p>
+              <p class="desc">Современный минималистичный дизайн, простота ухода.</p>
+              <div class="card-actions">
+                <button class="btn small" data-product="Рулонная штора «Мини»">Заказать</button>
+                <button class="btn small ghost" data-open-gallery="true">Посмотреть</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=60" alt="Портьеры">
+            <div class="card-body">
+              <h3>Портьеры «Люкс»</h3>
+              <p class="price">от 8 900 ₽</p>
+              <p class="desc">Тяжёлые портьеры с декоративной драпировкой и подкладкой.</p>
+              <div class="card-actions">
+                <button class="btn small" data-product="Портьеры «Люкс»">Заказать</button>
+                <button class="btn small ghost" data-open-gallery="true">Посмотреть</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> ЛюксШторы — Все права защищены</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
